@@ -277,7 +277,15 @@ function configSigmaElements(config) {
     $GP.bg2 = $(sigInst._core.domElements.bg2);
     var a = [],
         b,x=1;
-		for (b in sigInst.clusters) a.push('<div style="line-height:12px"><a href="#' + b + '"><div style="width:40px;height:12px;border:1px solid #fff;background:' + b + ';display:inline-block"></div> Group ' + (x++) + ' (' + sigInst.clusters[b].length + ' members)</a></div>');
+		for (b in sigInst.clusters) {
+    var node = sigInst._core.graph.nodesIndex[sigInst.clusters[b][0]];
+    var groupName = (node && node.attr && node.attr.attributes && node.attr.attributes.category)
+        ? node.attr.attributes.category
+        : "Group " + x;
+
+    a.push('<div style="line-height:12px"><a href="#' + b + '"><div style="width:40px;height:12px;border:1px solid #fff;background:' + b + ';display:inline-block"></div> ' + groupName + ' (' + sigInst.clusters[b].length + ' members)</a></div>');
+    x++;
+}
     //a.sort();
     $GP.cluster.content(a.join(""));
     b = {
