@@ -1,0 +1,53 @@
+{
+  "type": "network",
+  "version": "1.0",
+  "data": "data.json",
+  "logo": {
+    "file": "",
+    "link": "",
+    "text": "Arja Landis"
+  },
+  "text": {
+    "more": "This project maps how the public debate about AI is structured online. Starting from a seed list of 62 sites, the crawl (run in Hyphe) expanded to 101 websites by following links. These sites are sorted into six categories: AI labs and companies, AI safety and risk, critics and AI ethics, policy and regulators, research and academia, and media and blogs. The crawl records how many pages each site has and how it links to the others (indegree, outdegree, crawled pages). That makes it possible to see which actors are most cited, which communities link mainly to each other, and how the labs, safety organisations, critics, regulators and media connect. The categories give the analysis a way to compare these groups. The network includes recent additions such as the MisAnthropic Statement and the AI 2027 and AI 2040 scenario sites, so it also captures the current debate around Anthropic.",
+    "intro": "A web-crawl mapping the online AI debate: over 100 websites from AI labs, safety groups, critics, regulators, researchers and media, sorted into categories and analysed as a hyperlink network",
+    "title": "Website Network"
+  },
+  "legend": {
+    "edgeLabel": "Website connections",
+    "colorLabel": "Group",
+    "nodeLabel": "Websites"
+  },
+  "features": {
+    "search": true,
+    "groupSelectorAttribute": "Label",
+    "hoverBehavior": "dim"
+  },
+  "informationPanel": {
+    "groupByEdgeDirection": true,
+    "imageAttribute": false
+  },
+  "sigma": {
+    "drawingProperties": {
+      "defaultEdgeType": "curve",
+      "defaultHoverLabelBGColor": "#002147",
+      "defaultLabelBGColor": "#ddd",
+      "activeFontStyle": "bold",
+      "defaultLabelColor": "#000",
+      "labelThreshold": 10,
+      "defaultLabelHoverColor": "#fff",
+      "fontStyle": "bold",
+      "hoverFontStyle": "bold",
+      "defaultLabelSize": 14
+    },
+    "graphProperties": {
+      "maxEdgeSize": 0.5,
+      "minEdgeSize": 0.2,
+      "minNodeSize": 1,
+      "maxNodeSize": 7
+    },
+    "mouseProperties": {
+      "maxRatio": 20,
+      "minRatio": 0.75
+    }
+  }
+}
